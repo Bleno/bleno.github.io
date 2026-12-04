@@ -1,12 +1,15 @@
-Title: Deploy do pyramid no Nginx com pserve
-Date: 2015-04-15 12:00
-Modified: 2015-04-15 12:00
-Category: Programação
-Tags: Python, deploy, pyramid, web, framework,
-Slug: deploy-do-pyramid-no-nginx-com-pserve
-Authors: Bleno Silva
-Summary: Deploy do pyramid no Nginx com pserve
-Status: draft
++++
+title = "Deploy do pyramid no Nginx com pserve"
+date = "2015-04-15T12:00:00-03:00"
+lastmod = "2015-04-15T12:00:00-03:00"
+categories = ["Programação"]
+tags = ["Python", "deploy", "pyramid", "web", "framework"]
+slug = "deploy-do-pyramid-no-nginx-com-pserve"
+url = "/deploy-do-pyramid-no-nginx-com-pserve.html"
+authors = ["Bleno Silva"]
+summary = "Deploy do pyramid no Nginx com pserve"
+draft = true
++++
 
 
 == Criando usuário (Opcional) ==

@@ -1,16 +1,19 @@
-Title: Instalando o Tornado Web Framework
-Date: 2015-01-20 15:00
-Modified: 2015-04-15 09:25
-Category: Programação
-Tags: Tornado, Web, Framework, WebSocket
-Slug: instalando-o-tornado-web-framework
-Authors: Bleno Silva
-Summary: Tornado Web Framework
++++
+title = "Instalando o Tornado Web Framework"
+date = "2015-01-20T15:00:00-03:00"
+lastmod = "2015-04-15T09:25:00-03:00"
+categories = ["Programação"]
+tags = ["Tornado", "Web", "Framework", "WebSocket"]
+slug = "instalando-o-tornado-web-framework"
+url = "/instalando-o-tornado-web-framework.html"
+authors = ["Bleno Silva"]
+summary = "Tornado Web Framework"
++++
 
 
 
 Para desenvolver a aplicação com o tornado escolhi usar a versão mais recente do python que é a 3.5.1. 
-Então com a ajuda da ferramenta [pyenv]({filename}./pyenv.md) vou instalar esta versão do python.
+Então com a ajuda da ferramenta [pyenv](/instalando-diferentes-versões-de-python-com-pyenv.html) vou instalar esta versão do python.
 
 # Verifica se a versão 3.5.1 esta disponível
     

@@ -1,11 +1,14 @@
-Title: Certificado SSL Para Website com NGINX
-Date: 2016-11-09 12:00
-Modified: 2016-11-09 12:00
-Category: Infraestrutura
-Tags: Web, Webserver, SSL, Certificado, NGINX, Ubuntu, Centos
-Slug: certificado-ssl-para-website-com-nginx
-Authors: Bleno Silva
-Summary: Docker Container
++++
+title = "Certificado SSL Para Website com NGINX"
+date = "2016-11-09T12:00:00-03:00"
+lastmod = "2016-11-09T12:00:00-03:00"
+categories = ["Infraestrutura"]
+tags = ["Web", "Webserver", "SSL", "Certificado", "NGINX", "Ubuntu", "Centos"]
+slug = "certificado-ssl-para-website-com-nginx"
+url = "/certificado-ssl-para-website-com-nginx.html"
+authors = ["Bleno Silva"]
+summary = "Docker Container"
++++
 
 # Introdução
 

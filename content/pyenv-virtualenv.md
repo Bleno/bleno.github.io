@@ -1,11 +1,14 @@
-Title: Gerenciando virtualenv com pyenv-virtualenv
-Date: 2015-04-15 12:00
-Modified: 2015-04-15 12:00
-Category: Programação
-Tags: Python, pyenv, virtualenv, pyenv-virtualenv
-Slug: gerenciando-virtualenv-com-pyenv-virtualenv
-Authors: Bleno Silva
-Summary: Gerenciando virtualenv com pyenv-virtualenv
++++
+title = "Gerenciando virtualenv com pyenv-virtualenv"
+date = "2015-04-15T12:00:00-03:00"
+lastmod = "2015-04-15T12:00:00-03:00"
+categories = ["Programação"]
+tags = ["Python", "pyenv", "virtualenv", "pyenv-virtualenv"]
+slug = "gerenciando-virtualenv-com-pyenv-virtualenv"
+url = "/gerenciando-virtualenv-com-pyenv-virtualenv.html"
+authors = ["Bleno Silva"]
+summary = "Gerenciando virtualenv com pyenv-virtualenv"
++++
 
 # Overview
 

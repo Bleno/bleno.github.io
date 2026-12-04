@@ -1,5 +1,8 @@
-Title: My First Review
-Date: 2010-12-03 10:20
-Category: Teste
-Status: draft
-Following is a review of my favorite mechanical keyboard.
++++
+title = "My First Review"
+date = "2010-12-03T10:20:00-03:00"
+categories = ["Teste"]
+slug = "my-first-review"
+url = "/my-first-review.html"
+draft = true
++++

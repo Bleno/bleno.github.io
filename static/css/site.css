@@ -1,0 +1,147 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #24292f;
+  background: #f6f8fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.7;
+}
+
+a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem max(1.25rem, calc((100% - 860px) / 2));
+  background: #fff;
+  border-bottom: 1px solid #d8dee4;
+}
+
+.site-title {
+  color: #24292f;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.container {
+  width: min(100% - 2.5rem, 760px);
+  min-height: calc(100vh - 150px);
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+.intro {
+  margin-bottom: 3rem;
+}
+
+.intro h1,
+.article h1 {
+  line-height: 1.2;
+}
+
+.eyebrow,
+.entry-date {
+  color: #57606a;
+  font-size: 0.9rem;
+}
+
+.eyebrow {
+  margin-bottom: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.entry {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #d8dee4;
+}
+
+.entry h2,
+.entry h3 {
+  margin: 0.2rem 0;
+}
+
+.entry-date {
+  margin: 0;
+}
+
+.taxonomy,
+.article-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.taxonomy a,
+.article-tags a {
+  padding: 0.1rem 0.55rem;
+  border-radius: 1rem;
+  background: #ddf4ff;
+  font-size: 0.85rem;
+}
+
+.article-header {
+  margin-bottom: 2rem;
+}
+
+.article-summary {
+  color: #57606a;
+  font-size: 1.1rem;
+}
+
+.article-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.article-content pre {
+  overflow-x: auto;
+  padding: 1rem;
+  background: #eaeef2;
+  border-radius: 0.4rem;
+}
+
+.article-content code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.site-footer {
+  padding: 1.25rem;
+  text-align: center;
+  color: #57606a;
+  border-top: 1px solid #d8dee4;
+}
+
+@media (max-width: 560px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .container {
+    padding: 2rem 0;
+  }
+}

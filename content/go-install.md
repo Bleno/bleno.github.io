@@ -1,11 +1,14 @@
-Title: Instalando Go
-Date: 2015-06-07 16:29
-Modified: 2015-06-07 16:29
-Category: Programação
-Tags: Language, Programmer, Install, Go, Compile, Hello Word
-Slug: instalando-go
-Authors: Bleno Silva
-Summary: Go Language
++++
+title = "Instalando Go"
+date = "2015-06-07T16:29:00-03:00"
+lastmod = "2015-06-07T16:29:00-03:00"
+categories = ["Programação"]
+tags = ["Language", "Programmer", "Install", "Go", "Compile", "Hello Word"]
+slug = "instalando-go"
+url = "/instalando-go.html"
+authors = ["Bleno Silva"]
+summary = "Go Language"
++++
 
 # Baixar e extrair no diretório /usr/local
 

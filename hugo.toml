@@ -1,0 +1,120 @@
+baseURL = "https://bleno.github.io/"
+locale = "pt-BR"
+theme = "hugo-profile"
+defaultContentLanguage = "pt-br"
+title = "Bleno Developer"
+timeZone = "America/Sao_Paulo"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  author = "Bleno Silva"
+  description = "Artigos sobre desenvolvimento, tecnologia e ferramentas."
+  title = "Bleno Developer"
+  animate = true
+  useBootstrapCDN = false
+
+  [params.navbar]
+    align = "ms-auto"
+    brandName = "Bleno Developer"
+    disableSearch = false
+
+    [params.navbar.stickyNavBar]
+      enable = true
+      showOnScrollUp = true
+
+    [params.navbar.menus]
+      disableAbout = false
+      disableExperience = true
+      disableEducation = true
+      disableProjects = true
+      disableAchievements = true
+      disableContact = true
+
+  [params.hero]
+    enable = true
+    intro = "Olá, meu nome é"
+    title = "Bleno Silva"
+    subtitle = "Desenvolvedor e entusiasta de tecnologia"
+    content = "Artigos e anotações sobre desenvolvimento, tecnologia, infraestrutura e ferramentas."
+    image = "/images/github.png"
+
+    [params.hero.button]
+      enable = true
+      name = "Ver artigos"
+      url = "/categories/"
+      download = false
+      newPage = false
+
+    [params.hero.socialLinks]
+      [[params.hero.socialLinks.fontAwesomeIcons]]
+        icon = "fab fa-github"
+        url = "https://github.com/Bleno"
+
+  [params.about]
+    enable = true
+    title = "Sobre"
+    content = "Desenvolvedor, fã de tecnologia, games e música."
+    skills = { enable = false }
+
+  [params.experience]
+    enable = false
+    items = []
+
+  [params.education]
+    enable = false
+    items = []
+
+  [params.projects]
+    enable = false
+    items = []
+
+  [params.achievements]
+    enable = false
+    items = []
+
+  [params.contact]
+    enable = false
+
+  [params.footer.recentPosts]
+    enable = true
+    title = "Artigos recentes"
+    count = 3
+    disableFeaturedImage = true
+
+  [params.footer.socialNetworks]
+    github = "https://github.com/Bleno"
+
+  [params.listPages]
+    disableFeaturedImage = true
+
+  [params.singlePages]
+    socialShare = true
+    [params.singlePages.readTime]
+      enable = true
+      content = "min de leitura"
+    [params.singlePages.scrollprogress]
+      enable = true
+    [params.singlePages.tags]
+      openInNewTab = true
+
+  [params.terms]
+    read = "Ler"
+    toc = "Conteúdo"
+    copyright = "Todos os direitos reservados"
+    emailText = "Confira este site"
+
+[[menus.main]]
+  name = "Artigos"
+  title = "Artigos"
+  url = "/categories/"
+  weight = 1

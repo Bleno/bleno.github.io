@@ -1,12 +1,15 @@
-Title: Pyramid the web framework
-Date: 2015-04-15 12:00
-Modified: 2015-04-15 12:00
-Category: Programação
-Tags: Python, deploy, pyramid, web, framework, develop
-Slug: pyramid-the-web-framework
-Authors: Bleno Silva
-Summary: Pyramid the web framework
-Status: draft
++++
+title = "Pyramid the web framework"
+date = "2015-04-15T12:00:00-03:00"
+lastmod = "2015-04-15T12:00:00-03:00"
+categories = ["Programação"]
+tags = ["Python", "deploy", "pyramid", "web", "framework", "develop"]
+slug = "pyramid-the-web-framework"
+url = "/pyramid-the-web-framework.html"
+authors = ["Bleno Silva"]
+summary = "Pyramid the web framework"
+draft = true
++++
 
 Instalação do LBGenerator com Nginx, pserve e supervisor
 

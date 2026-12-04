@@ -1,11 +1,14 @@
-Title: Instalando e usando docker compose
-Date: 2016-12-26 11:53
-Modified: 2017-05-11 09:34
-Category: Infraestrutura
-Tags: Docker, Container, Compose, Ferramentas
-Slug: instalando-e-usando-docker-compose
-Authors: Bleno Silva
-Summary: Docker Container
++++
+title = "Instalando e usando docker compose"
+date = "2016-12-26T11:53:00-03:00"
+lastmod = "2017-05-11T09:34:00-03:00"
+categories = ["Infraestrutura"]
+tags = ["Docker", "Container", "Compose", "Ferramentas"]
+slug = "instalando-e-usando-docker-compose"
+url = "/instalando-e-usando-docker-compose.html"
+authors = ["Bleno Silva"]
+summary = "Docker Container"
++++
 
 
 
@@ -16,7 +19,7 @@ para criar ambientes através de seu arquivo de configuração no formato <code>
 
 # Verifique se já possui o docker instalado
 
-Caso não tenha do docker instalado veja [instalando o docker]({filename}/docker.md) para mais informações
+Caso não tenha o docker instalado, veja [instalando o docker](/instalando-docker-ubuntu-14-04.html) para mais informações.
 
 
 # Instalado o docker compose

@@ -1,11 +1,14 @@
-Title: Instalando diferentes versões de Python com pyenv
-Date: 2015-12-25 21:08
-Modified: 2015-12-25 21:08
-Category: Programação
-Tags: Python, pyenv
-Slug: instalando-diferentes-versões-de-python-com-pyenv
-Authors: Bleno Silva
-Summary: Instalar pyenv
++++
+title = "Instalando diferentes versões de Python com pyenv"
+date = "2015-12-25T21:08:00-03:00"
+lastmod = "2015-12-25T21:08:00-03:00"
+categories = ["Programação"]
+tags = ["Python", "pyenv"]
+slug = "instalando-diferentes-versões-de-python-com-pyenv"
+url = "/instalando-diferentes-versões-de-python-com-pyenv.html"
+authors = ["Bleno Silva"]
+summary = "Instalar pyenv"
++++
 
 >Hoje resolvi falar do __pyenv__, que é nada mais nada menos que um gerenciador para instalações de interpretador Python.
 >

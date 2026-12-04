@@ -1,11 +1,14 @@
-Title: Instalando Docker Ubuntu 14.04
-Date: 2015-04-11 10:00
-Modified: 2015-04-15 09:23
-Category: Programação
-Tags: Docker, Container, Ferramentas
-Slug: instalando-docker-ubuntu-14-04
-Authors: Bleno Silva
-Summary: Docker Container
++++
+title = "Instalando Docker Ubuntu 14.04"
+date = "2015-04-11T10:00:00-03:00"
+lastmod = "2015-04-15T09:23:00-03:00"
+categories = ["Programação"]
+tags = ["Docker", "Container", "Ferramentas"]
+slug = "instalando-docker-ubuntu-14-04"
+url = "/instalando-docker-ubuntu-14-04.html"
+authors = ["Bleno Silva"]
+summary = "Docker Container"
++++
 
 # Dependências
 

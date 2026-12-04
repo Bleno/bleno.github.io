@@ -1,11 +1,14 @@
-Title: Instalando Node JS Ubuntu 14.04
-Date: 2015-07-11 16:24
-Modified: 2015-07-11 16:24
-Category: Programação
-Tags: nodejs, node, js, instalar, javascript, npm, package manager
-Slug: instalando-nodejs
-Authors: Bleno Silva
-Summary: Node JS npm
++++
+title = "Instalando Node JS Ubuntu 14.04"
+date = "2015-07-11T16:24:00-03:00"
+lastmod = "2015-07-11T16:24:00-03:00"
+categories = ["Programação"]
+tags = ["nodejs", "node", "js", "instalar", "javascript", "npm", "package manager"]
+slug = "instalando-nodejs"
+url = "/instalando-nodejs.html"
+authors = ["Bleno Silva"]
+summary = "Node JS npm"
++++
 
 
 # Instalando via script

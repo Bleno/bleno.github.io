@@ -1,11 +1,14 @@
-Title: Instalando Elastic com Kibana no Ubuntu 14.04
-Date: 2015-01-20 15:00
-Modified: 2015-04-15 08:49
-Category: Programação
-Tags: Elastic, Kibana
-Slug: instalando-elastic-kibana-no-ubuntu-14-04
-Authors: Bleno Silva
-Summary: Elastic Kibana
++++
+title = "Instalando Elastic com Kibana no Ubuntu 14.04"
+date = "2015-01-20T15:00:00-03:00"
+lastmod = "2015-04-15T08:49:00-03:00"
+categories = ["Programação"]
+tags = ["Elastic", "Kibana"]
+slug = "instalando-elastic-kibana-no-ubuntu-14-04"
+url = "/instalando-elastic-kibana-no-ubuntu-14-04.html"
+authors = ["Bleno Silva"]
+summary = "Elastic Kibana"
++++
 
 
 === Instalando Elastic com Kibana no Ubuntu 14.04 ===
