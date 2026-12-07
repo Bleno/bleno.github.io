@@ -34,18 +34,18 @@ enableRobotsTXT = true
 
     [params.navbar.menus]
       disableAbout = false
-      disableExperience = true
-      disableEducation = true
-      disableProjects = true
-      disableAchievements = true
-      disableContact = true
+      disableExperience = false
+      disableEducation = false
+      disableProjects = false
+      disableAchievements = false
+      disableContact = false
 
   [params.hero]
     enable = true
     intro = "Olá, meu nome é"
     title = "Bleno Silva"
-    subtitle = "Desenvolvedor e entusiasta de tecnologia"
-    content = "Artigos e anotações sobre desenvolvimento, tecnologia, infraestrutura e ferramentas."
+    subtitle = "Software Engineer | Desenvolvimento e DevOps"
+    content = "Atuo com desenvolvimento de software e práticas DevOps, conectando aplicações, automação e infraestrutura. Compartilho aqui artigos e anotações sobre tecnologia, Kubernetes, CI/CD, bancos de dados e ferramentas."
     image = "/images/github.png"
 
     [params.hero.button]
@@ -63,27 +63,79 @@ enableRobotsTXT = true
   [params.about]
     enable = true
     title = "Sobre"
-    content = "Desenvolvedor, fã de tecnologia, games e música."
-    skills = { enable = false }
+    content = "Sou Software Engineer com mais de 14 anos de experiência em tecnologia, atuando desde 2012 no desenvolvimento e na manutenção de aplicações, APIs e automações. Ao longo da carreira, ampliei minha atuação para infraestrutura, DevOps e cloud.\n\nMinha experiência combina Java, Spring Boot e Python com Docker, Kubernetes, GitLab CI/CD, AWS, PostgreSQL em alta disponibilidade, Prometheus e Grafana. Trabalho com desenvolvimento de software, administração e troubleshooting de ambientes e automação de pipelines.\n\nBusco seguir evoluindo em engenharia de software, DevOps e cloud, aprofundando conhecimentos em Kubernetes, confiabilidade, automação e Infrastructure as Code. Quero contribuir em equipes que valorizem colaboração, melhoria contínua e sistemas seguros, observáveis e resilientes.\n\nEste site reúne artigos e anotações práticas sobre tecnologia e ferramentas. Fora do trabalho, gosto de games e música."
+    skills = { enable = true, title = "Áreas e tecnologias com que trabalho", items = ["Java", "Spring Boot", "Python", "APIs REST", "Docker", "Kubernetes", "GitLab CI/CD", "AWS", "PostgreSQL e Patroni", "Prometheus e Grafana", "Linux", "Ansible"] }
 
   [params.experience]
-    enable = false
-    items = []
+    enable = true
+    title = "Experiência"
+
+  [[params.experience.items]]
+    company = "Desenvolvimento de software"
+    [[params.experience.items.jobs]]
+      name = "Software Engineer / Desenvolvedor"
+      date = "2012 - atual"
+      content = "Atuação em diferentes equipes e empresas no desenvolvimento e manutenção de aplicações web, sistemas corporativos, APIs REST e automações. Experiência com Python (Django, Pyramid e FastAPI), Java e Spring Boot, PHP, JavaScript/TypeScript, Angular e bancos relacionais e NoSQL."
+
+  [[params.experience.items]]
+    company = "DevOps e infraestrutura"
+    [[params.experience.items.jobs]]
+      name = "Engenharia DevOps e operação de plataformas"
+      content = "Experiência prática com administração e troubleshooting de ambientes Kubernetes, Docker e Linux; construção e manutenção de pipelines GitLab CI/CD; operação de aplicações e clusters PostgreSQL em alta disponibilidade com Patroni; e monitoramento com Prometheus e Grafana. Também trabalhei com Rancher, GitLab Runner, Nexus, Kong, Ansible e AWS."
 
   [params.education]
-    enable = false
-    items = []
+    enable = true
+    title = "Formação e desenvolvimento"
+    index = false
+
+  [[params.education.items]]
+    title = "Análise e Desenvolvimento de Sistemas"
+    school = { name = "Graduação — curso pausado" }
+    content = "Formação superior em andamento, atualmente pausada."
+
+  [[params.education.items]]
+    title = "AWS Certified Solutions Architect – Associate"
+    school = { name = "Preparação para certificação" }
+    content = "Estudos preparatórios realizados. A certificação ainda não foi obtida."
+
+  [[params.education.items]]
+    title = "Próximos passos"
+    school = { name = "Evolução profissional" }
+    content = "Aprofundar conhecimentos de cloud, Kubernetes, Infrastructure as Code, automação e confiabilidade de plataformas, mantendo a combinação entre engenharia de software e DevOps."
 
   [params.projects]
-    enable = false
-    items = []
+    enable = true
+    title = "Projetos e conteúdo"
+
+  [[params.projects.items]]
+    title = "Bleno Developer"
+    content = "Site pessoal e acervo de artigos técnicos sobre desenvolvimento, infraestrutura, bancos de dados, automação e ferramentas. Migrado de Pelican para Hugo."
+    badges = ["Hugo", "Markdown", "Desenvolvimento", "DevOps"]
+    featured = { name = "Ver artigos", link = "/categories/" }
+    links = [{ icon = "fab fa-github", url = "https://github.com/Bleno/bleno.github.io" }]
 
   [params.achievements]
-    enable = false
-    items = []
+    enable = true
+    title = "Trajetória e objetivos"
+
+  [[params.achievements.items]]
+    title = "Mais de 14 anos em tecnologia"
+    content = "Trajetória iniciada em 2012, com experiência em desenvolvimento de software e atuação ampliada para DevOps e infraestrutura."
+
+  [[params.achievements.items]]
+    title = "Perfil que conecta desenvolvimento e operações"
+    content = "Experiência ao longo do ciclo de vida de aplicações: desenvolvimento, automação de entrega, operação, observabilidade e troubleshooting."
+
+  [[params.achievements.items]]
+    title = "Certificações e evolução contínua"
+    content = "Preparação para AWS Solutions Architect – Associate. Próximo foco de desenvolvimento: aprofundar cloud, Kubernetes, Infrastructure as Code e confiabilidade. A certificação AWS ainda não foi obtida."
 
   [params.contact]
-    enable = false
+    enable = true
+    title = "Entre em contato"
+    content = "Aberto a conversas sobre oportunidades em engenharia de software, DevOps e cloud. Você pode falar comigo pelo LinkedIn."
+    btnName = "Meu LinkedIn"
+    btnLink = "https://www.linkedin.com/in/bleno-nascimento/"
 
   [params.footer.recentPosts]
     enable = true
